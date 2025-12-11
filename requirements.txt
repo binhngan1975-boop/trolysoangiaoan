@@ -1,6 +1,6 @@
 streamlit
 google-generativeai
-pyton-docx
+python-docx
 Pillow
 pandas
 openpyxl
